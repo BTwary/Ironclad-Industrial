@@ -22,7 +22,7 @@
   <line x1="0" y1="430" x2="800" y2="430" stroke="rgba(249,115,22,0.28)" stroke-width="1.5"/>
   <rect x="28" y="24" width="130" height="28" rx="4" fill="rgba(249,115,22,0.14)" stroke="rgba(249,115,22,0.45)"/>
   <text x="93" y="42" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#FB923C" text-anchor="middle">SKU LB-300</text>
-  <text x="772" y="42" font-family="system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#94A3B8" text-anchor="end">LIFTING & RIGGING</text>
+  <text x="772" y="42" font-family="system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#94A3B8" text-anchor="end">LIFTING &amp; RIGGING</text>
   
     <rect x="140" y="215" width="520" height="58" rx="6" fill="url(#accent)" stroke="#FED7AA" stroke-width="2"/>
     <rect x="372" y="160" width="56" height="55" rx="6" fill="url(#steel)"/>
