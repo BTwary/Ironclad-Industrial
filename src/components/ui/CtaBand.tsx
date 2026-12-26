@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
+import FlowBackdrop from './FlowBackdrop';
 
 interface CtaBandProps {
   title?: string;
@@ -11,11 +12,17 @@ export default function CtaBand({
   description = 'Send us your application, size and quantity. We will respond with product options and lead-time guidance during business hours.',
 }: CtaBandProps) {
   return (
-    <section className="border-y border-slate-200 bg-navy py-14 text-white">
-      <div className="container-page flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+    <section className="relative isolate overflow-hidden border-y border-white/10 bg-[#050B12] py-16 text-white">
+      <FlowBackdrop
+        variant="converge"
+        tone="dark"
+        focalX={1080}
+        focalY={520}
+      />
+      <div className="container-page relative flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
           <p className="eyebrow">Next step</p>
-          <h2 className="mt-2 text-2xl font-extrabold tracking-tight sm:text-3xl">
+          <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
             {title}
           </h2>
           <p className="mt-3 text-sm leading-6 text-slate-300">{description}</p>

@@ -16,9 +16,12 @@ export default {
         },
         steel: '#64748B',
         offwhite: '#F8FAFC',
+        obsidian: '#050B12',
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
     },
   },

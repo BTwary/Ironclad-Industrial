@@ -6,10 +6,23 @@ export interface Crumb {
   to?: string;
 }
 
-export default function Breadcrumbs({ items }: { items: Crumb[] }) {
+interface BreadcrumbsProps {
+  items: Crumb[];
+  tone?: 'light' | 'dark';
+}
+
+export default function Breadcrumbs({
+  items,
+  tone = 'light',
+}: BreadcrumbsProps) {
+  const base = tone === 'dark' ? 'text-slate-400' : 'text-slate-500';
+  const current = tone === 'dark' ? 'text-slate-100' : 'text-slate-700';
+
   return (
     <nav aria-label="Breadcrumb" className="mb-6">
-      <ol className="flex flex-wrap items-center gap-1.5 text-xs font-medium text-slate-500">
+      <ol
+        className={`flex flex-wrap items-center gap-1.5 text-xs font-medium ${base}`}
+      >
         {items.map((item, index) => (
           <li
             key={`${item.label}-${index}`}
@@ -20,7 +33,7 @@ export default function Breadcrumbs({ items }: { items: Crumb[] }) {
                 {item.label}
               </Link>
             ) : (
-              <span aria-current="page" className="text-slate-700">
+              <span aria-current="page" className={current}>
                 {item.label}
               </span>
             )}

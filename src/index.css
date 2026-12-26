@@ -59,3 +59,179 @@
     @apply border-red-400 focus:border-red-500 focus:ring-red-500;
   }
 }
+
+@layer utilities {
+  .glass-chip {
+    @apply border border-white/15 bg-white/[0.04] backdrop-blur-md;
+  }
+}
+
+/* ============================================================
+   RIVER FLOW MOTION SYSTEM
+   - flow-draw : strands draw themselves along their path
+   - flow-dash : travelling pulse that flows along the path
+   - focal-glow / focal-ring : pulsing merge/origin point
+   - page-originate : every route reveals from one focal point
+   ============================================================ */
+
+@keyframes flowDraw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes flowDashMove {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -1;
+  }
+}
+
+@keyframes flowDashFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes flowDrift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.85;
+  }
+  50% {
+    transform: translate3d(10px, -7px, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes flowGlow {
+  0%,
+  100% {
+    opacity: 0.82;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes focalPulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(0.92);
+  }
+  50% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(1.08);
+  }
+}
+
+@keyframes focalRing {
+  0% {
+    opacity: 0.7;
+    transform: translate(-50%, -50%) scale(0.6);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(3.2);
+  }
+}
+
+@keyframes pageOriginate {
+  0% {
+    opacity: 0;
+    clip-path: circle(0% at 50% 16%);
+  }
+  55% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    clip-path: circle(150% at 50% 16%);
+  }
+}
+
+.flow-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: flowDraw 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.flow-dash {
+  stroke-dasharray: 0.09 0.91;
+  stroke-dashoffset: 0;
+  opacity: 0;
+  animation:
+    flowDashMove 7s linear infinite,
+    flowDashFade 0.9s ease forwards;
+}
+
+.focal-glow {
+  animation: focalPulse 3.4s ease-in-out infinite;
+}
+
+.focal-ring {
+  animation: focalRing 2.8s ease-out infinite;
+}
+
+.page-originate {
+  animation: pageOriginate 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-flow-drift {
+  animation: flowDrift 9s ease-in-out infinite;
+}
+
+.animate-flow-drift-reverse {
+  animation: flowDrift 11s ease-in-out infinite reverse;
+}
+
+.animate-flow-glow {
+  animation: flowGlow 5.5s ease-in-out infinite;
+}
+
+/* Scenes pause until scrolled into view, then run */
+.flow-scene .flow-draw,
+.flow-scene .flow-dash,
+.flow-scene .focal-glow,
+.flow-scene .focal-ring {
+  animation-play-state: paused;
+}
+
+.flow-scene.is-active .flow-draw,
+.flow-scene.is-active .flow-dash,
+.flow-scene.is-active .focal-glow,
+.flow-scene.is-active .focal-ring {
+  animation-play-state: running;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-draw {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .flow-dash {
+    display: none;
+  }
+  .focal-glow,
+  .focal-ring,
+  .page-originate,
+  .animate-flow-drift,
+  .animate-flow-drift-reverse,
+  .animate-flow-glow {
+    animation: none;
+  }
+  .page-originate {
+    clip-path: none;
+    opacity: 1;
+  }
+}

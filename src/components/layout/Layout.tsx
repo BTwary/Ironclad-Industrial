@@ -21,7 +21,15 @@ export default function Layout() {
 
       <Header />
 
-      <main id="main" className="flex-1" key={`${pathname}${search}`}>
+      {/*
+        key forces remount on route change → .page-originate replays.
+        Every page reveals radially from one focal point (50% 16%).
+      */}
+      <main
+        id="main"
+        key={`${pathname}${search}`}
+        className="page-originate flex-1"
+      >
         <Outlet />
       </main>
 
