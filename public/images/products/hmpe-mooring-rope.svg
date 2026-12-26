@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1726"/>
+      <stop offset="100%" stop-color="#192538"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="50%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <line x1="0" y1="430" x2="800" y2="430" stroke="rgba(249,115,22,0.28)" stroke-width="1.5"/>
+  <rect x="28" y="24" width="130" height="28" rx="4" fill="rgba(249,115,22,0.14)" stroke="rgba(249,115,22,0.45)"/>
+  <text x="93" y="42" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#FB923C" text-anchor="middle">SKU HMR-240</text>
+  <text x="772" y="42" font-family="system-ui,sans-serif" font-size="12" font-weight="600" letter-spacing="1.5" fill="#94A3B8" text-anchor="end">SYNTHETIC ROPE</text>
+  
+    <ellipse cx="400" cy="270" rx="180" ry="96" fill="none" stroke="#E2E8F0" stroke-width="26"/>
+    <ellipse cx="400" cy="270" rx="136" ry="70" fill="none" stroke="#CBD5E1" stroke-width="24"/>
+    <ellipse cx="400" cy="270" rx="92" ry="44" fill="none" stroke="#94A3B8" stroke-width="22"/>
+    <path d="M 555 245 C 625 210, 650 155, 595 140 C 545 128, 520 185, 545 225" fill="none" stroke="url(#accent)" stroke-width="20" stroke-linecap="round"/>
+  
+</svg>

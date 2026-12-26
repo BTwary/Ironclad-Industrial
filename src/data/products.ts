@@ -1,21 +1,12 @@
 import type { Product } from '../types';
 
-const mooringImage =
-  'https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1200&q=80';
-const towingImage =
-  'https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80';
-const liftingImage =
-  'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80';
-const syntheticImage =
-  'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80';
-
 export const products: Product[] = [
   {
     slug: 'heavy-duty-mooring-bollard',
     sku: 'MB-450',
     name: 'Heavy-Duty Mooring Bollard',
     category: 'mooring-equipment',
-    image: mooringImage,
+    image: '/images/products/heavy-duty-mooring-bollard.svg',
     imageAlt: 'Heavy-duty mooring bollard at a marine terminal',
     shortDescription:
       'Cast-steel bollard for high-load mooring and berthing applications.',
@@ -42,7 +33,7 @@ export const products: Product[] = [
     sku: 'QRH-120',
     name: 'Quick-Release Mooring Hook',
     category: 'mooring-equipment',
-    image: mooringImage,
+    image: '/images/products/quick-release-mooring-hook.svg',
     imageAlt: 'Quick-release mooring hook for marine line handling',
     shortDescription:
       'Lever-operated quick-release hook for controlled line release under load.',
@@ -68,7 +59,7 @@ export const products: Product[] = [
     sku: 'MCS-80',
     name: 'Mooring Chain Stopper',
     category: 'mooring-equipment',
-    image: mooringImage,
+    image: '/images/products/mooring-chain-stopper.svg',
     imageAlt: 'Mooring chain stopper for vessel and dock chain handling',
     shortDescription:
       'Deck-mounted chain stopper for controlling mooring chain tension.',
@@ -94,7 +85,7 @@ export const products: Product[] = [
     sku: 'TS-85',
     name: 'Towing Shackle',
     category: 'towing-equipment',
-    image: towingImage,
+    image: '/images/products/towing-shackle.svg',
     imageAlt: 'Bolt-type towing shackle for heavy towing lines',
     shortDescription:
       'Bolt-type towing shackle with a broad bow for line and bridle connections.',
@@ -120,7 +111,7 @@ export const products: Product[] = [
     sku: 'TBA-200',
     name: 'Towing Bridle Assembly',
     category: 'towing-equipment',
-    image: towingImage,
+    image: '/images/products/towing-bridle-assembly.svg',
     imageAlt: 'Two-leg towing bridle assembly for marine towing operations',
     shortDescription:
       'Two-leg synthetic bridle assembly for distributing towing loads.',
@@ -147,7 +138,7 @@ export const products: Product[] = [
     sku: 'TWL-150',
     name: 'Towing Winch Line',
     category: 'towing-equipment',
-    image: towingImage,
+    image: '/images/products/towing-winch-line.svg',
     imageAlt: 'Synthetic towing winch line for marine winches',
     shortDescription:
       'High-strength synthetic winch line for controlled towing applications.',
@@ -173,7 +164,7 @@ export const products: Product[] = [
     sku: 'ACS-150',
     name: 'Alloy Chain Sling',
     category: 'lifting-rigging',
-    image: liftingImage,
+    image: '/images/products/alloy-chain-sling.svg',
     imageAlt: 'Two-leg alloy chain sling for industrial lifting',
     shortDescription:
       'Two-leg alloy chain sling for heavy industrial lifting applications.',
@@ -200,7 +191,7 @@ export const products: Product[] = [
     sku: 'HDS-55',
     name: 'Heavy-Duty Shackle',
     category: 'lifting-rigging',
-    image: liftingImage,
+    image: '/images/products/heavy-duty-shackle.svg',
     imageAlt: 'Heavy-duty bow shackle for lifting and rigging',
     shortDescription:
       'Bow shackle for lifting, rigging and general industrial connections.',
@@ -226,7 +217,7 @@ export const products: Product[] = [
     sku: 'LB-300',
     name: 'Lifting Beam',
     category: 'lifting-rigging',
-    image: liftingImage,
+    image: '/images/products/lifting-beam.svg',
     imageAlt: 'Adjustable lifting beam for heavy industrial lifts',
     shortDescription:
       'Adjustable lifting beam for controlled, balanced heavy lifts.',
@@ -252,7 +243,7 @@ export const products: Product[] = [
     sku: 'HMR-240',
     name: 'HMPE Mooring Rope',
     category: 'synthetic-rope',
-    image: syntheticImage,
+    image: '/images/products/hmpe-mooring-rope.svg',
     imageAlt: 'HMPE mooring rope for marine mooring applications',
     shortDescription:
       'High-modulus polyethylene mooring rope with low elongation.',
@@ -280,7 +271,7 @@ export const products: Product[] = [
     sku: 'PTL-200',
     name: 'Polyester Towline',
     category: 'synthetic-rope',
-    image: syntheticImage,
+    image: '/images/products/polyester-towline.svg',
     imageAlt: 'Polyester towline for tug and barge towing',
     shortDescription:
       'Eight-strand plaited polyester towline for controlled energy absorption.',
@@ -307,7 +298,7 @@ export const products: Product[] = [
     sku: 'SSS-60',
     name: 'Synthetic Soft Shackle',
     category: 'synthetic-rope',
-    image: syntheticImage,
+    image: '/images/products/synthetic-soft-shackle.svg',
     imageAlt: 'Synthetic soft shackle for lightweight rigging connections',
     shortDescription:
       'Lightweight HMPE soft shackle for quick, non-metallic connections.',
